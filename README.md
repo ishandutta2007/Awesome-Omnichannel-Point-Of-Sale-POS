@@ -65,7 +65,7 @@ The **global POS software market** was valued at **~$18.5B in 2024** 💰 and is
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description | Stack | Best For |
+| Project | GitHub_Stars | Description | Stack | Best For |
 |---------|-------|-------------|-------|----------|
 | **[fuint](https://github.com/fushengqian/fuint)** [![GitHub Repo stars](https://img.shields.io/github/stars/fushengqian/fuint?style=social&color=white)](https://github.com/fushengqian/fuint/stargazers) | 1,817 ⭐ | Open-source membership marketing and POS system with online mall + offline cashier, multi-tenant SaaS, WeChat Mini Program/H5, member levels, commissions, distribution fission, kitchen KDS, cloud printing | Java, Spring Boot 3, Vue 3, Uniapp | Businesses wanting open-source membership marketing + POS with multi-tenant SaaS and Chinese ecosystem integrations |
 | **[yshop](https://github.com/guchengwuyue/yshopmall)** [![GitHub Repo stars](https://img.shields.io/github/stars/guchengwuyue/yshopmall?style=social&color=white)](https://github.com/guchengwuyue/yshopmall/stargazers) | 1,643 ⭐ | Multi-store, SaaS multi-tenant ordering system: scan-to-order dine-in, delivery, self-pickup, Douyin group-buy, offline cashier, points mall, member center, invite-friend cashback | Spring Boot 3, JDK 17, Vue 3, Uniapp | Restaurants and retailers wanting multi-tenant ordering/cashier with Chinese social commerce integrations |
